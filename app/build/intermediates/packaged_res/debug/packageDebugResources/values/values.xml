@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sticker Keyboard</string>
+    <style name="Theme.StickerKeyboard" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">#FF6B00</item>
+        <item name="android:windowBackground">#0D0D0D</item>
+    </style>
+</resources>

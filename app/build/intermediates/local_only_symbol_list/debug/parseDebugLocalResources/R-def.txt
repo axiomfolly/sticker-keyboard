@@ -1,0 +1,16 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id close_keyboard_button
+id pack_tabs_container
+id sticker_image
+id stickers_grid
+layout item_sticker
+layout keyboard_view
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Theme.StickerKeyboard
+xml file_paths
+xml method

@@ -1,0 +1,453 @@
+-- Merging decision tree log ---
+provider#androidx.core.content.FileProvider
+INJECTED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:50:9-58:20
+	android:grantUriPermissions
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:54:13-47
+	android:authorities
+		INJECTED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:52:13-64
+	android:exported
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:53:13-37
+	android:name
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:51:13-62
+manifest
+ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:2:1-62:12
+INJECTED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:2:1-62:12
+INJECTED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:2:1-62:12
+INJECTED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:2:1-62:12
+MERGED from [androidx.navigation:navigation-common:2.8.2] /home/agentlab/.gradle/caches/8.11.1/transforms/4ee145866fa61608e159e936e5e946e1/transformed/navigation-common-2.8.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.8.2] /home/agentlab/.gradle/caches/8.11.1/transforms/ea56e5251bffb4b280ed0f48019c4c9e/transformed/navigation-runtime-2.8.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.2] /home/agentlab/.gradle/caches/8.11.1/transforms/9fed4b461a75e32839993ea4be80e084/transformed/navigation-common-ktx-2.8.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.2] /home/agentlab/.gradle/caches/8.11.1/transforms/9a9e504a363ee95ca9e07daa65499dee/transformed/navigation-runtime-ktx-2.8.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.8.2] /home/agentlab/.gradle/caches/8.11.1/transforms/4a7147a0fe9afbd2e760ee2ffc234355/transformed/jetified-navigation-compose-2.8.2/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-compose:2.7.0] /home/agentlab/.gradle/caches/8.11.1/transforms/a293ec9882d19c0108f7b676720f8844/transformed/jetified-coil-compose-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil:2.7.0] /home/agentlab/.gradle/caches/8.11.1/transforms/69a71a49c8db490635cbd612c53a8111/transformed/jetified-coil-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] /home/agentlab/.gradle/caches/8.11.1/transforms/7f2fc3104a25907491b2e1cc62b30d3d/transformed/jetified-coil-compose-base-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-base:2.7.0] /home/agentlab/.gradle/caches/8.11.1/transforms/f0585bef2b6c64f5ca09d9e9e7456570/transformed/jetified-coil-base-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /home/agentlab/.gradle/caches/8.11.1/transforms/5b46c09b41c8e7abca515c2b75c6b8d3/transformed/jetified-appcompat-resources-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] /home/agentlab/.gradle/caches/8.11.1/transforms/7d56d4198e9a2a950c514091fed8d2f2/transformed/appcompat-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.5.4] /home/agentlab/.gradle/caches/8.11.1/transforms/e75b1d17cd370192a2b11714a6e6b9e4/transformed/fragment-1.5.4/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.9.2] /home/agentlab/.gradle/caches/8.11.1/transforms/2d20716507c2a4dcc712907963734cc2/transformed/jetified-activity-1.9.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/531af081e5af56075786d353bfacce0a/transformed/jetified-emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/ba61cb8929b7b9cb47649e88016fe7a3/transformed/jetified-material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.0] /home/agentlab/.gradle/caches/8.11.1/transforms/d746cb3c0842abcb4052c460ac791d4f/transformed/jetified-material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/baa2aa2aaf697e59c77292f3a35864fe/transformed/jetified-foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/0556c11dc09854754a4acadab45a7980/transformed/jetified-foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/242822f975074669d4b9ea1bafc5a9e3/transformed/jetified-animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/d27f72254639b3c8ae1adf3ea54097e6/transformed/jetified-animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/43c77f5617143c6fcde13b6604969d18/transformed/jetified-ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/806b79bc0f879e9ae15c6dbab9575863/transformed/jetified-ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/c0404fa9b5e589f9eceb3dae8b0851f5/transformed/jetified-ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/fb28ba9ebbb0d8ff83144e2314579c24/transformed/jetified-ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-util-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/c7a6d41970cad05a527eebdf8b142d3f/transformed/jetified-ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/7521bc48ff2079ed6555e7ced23e93fa/transformed/jetified-ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/a368830371a012764da5e32fbb06a71d/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.loader:loader:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/27d39ca6fcaf5746ae796aa44f7f4d93/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /home/agentlab/.gradle/caches/8.11.1/transforms/31e0d8d2b5eda0f56b81882f5bfc08ce/transformed/recyclerview-1.3.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/9f6088d70e2b6e9c58a2c7b983ed4808/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.13.1] /home/agentlab/.gradle/caches/8.11.1/transforms/6b8bdce836d4220944717c657252b28b/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/d35dfea1c4560214dc3871edd0023ad3/transformed/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/9bcb4ca8bf5cb8da0cb2bed5f1ce8707/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/90fd9fbacd517f5e9183070ceb4ec86e/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/agentlab/.gradle/caches/8.11.1/transforms/61390223994a0fa520eb3bebfcac5249/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/agentlab/.gradle/caches/8.11.1/transforms/2458e6e7f6710282bbc798e8adc41e91/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.autofill:autofill:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/f8715cf485cade0012f7aeee84328dd0/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/agentlab/.gradle/caches/8.11.1/transforms/529712f67e760cfba4740f06ac2dda17/transformed/jetified-graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.13.1] /home/agentlab/.gradle/caches/8.11.1/transforms/bf0e77d1729f001c9d8e57bb83e9ad00/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/agentlab/.gradle/caches/8.11.1/transforms/a7a864b8dc7d2b08b8d5f13b5da1cc5b/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/agentlab/.gradle/caches/8.11.1/transforms/9d44336b9f6ea671460b18e8bc61fcad/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/c1006269ad9d4931e07fca2dcac46b02/transformed/jetified-lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/a61625b869681fa0e7f04eff3da74871/transformed/jetified-lifecycle-livedata-core-ktx-2.8.6/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/d826313c89e9d136ffe06697b061c1f4/transformed/lifecycle-livedata-2.8.6/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/8269edb335f8a590ada5f1b2ab9ec4ff/transformed/jetified-lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/0f6f17a851e742c0e2abfc8c8d200531/transformed/lifecycle-viewmodel-2.8.6/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/cf25110ad9d73e1a39ce1dd9e5d28d0b/transformed/jetified-lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/e40833aea8bd855839017705d0f11e0a/transformed/lifecycle-livedata-core-2.8.6/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/282a4e657af6f338ca8611c4e9e9d772/transformed/jetified-lifecycle-process-2.8.6/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/2bda708c891f5e57e9867aae565b5e47/transformed/jetified-lifecycle-viewmodel-savedstate-2.8.6/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/0b1100d50fee52ef75c9481c18eb0cd4/transformed/jetified-lifecycle-viewmodel-ktx-2.8.6/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/09e1f39aeb11e7bd2bbea6662bf0e7d3/transformed/jetified-lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/cca55aacec6a482437f2965c3c03b69d/transformed/jetified-lifecycle-viewmodel-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /home/agentlab/.gradle/caches/8.11.1/transforms/884758e1c74db67dc6f807fc2ad26c08/transformed/jetified-accompanist-drawablepainter-0.32.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.0] /home/agentlab/.gradle/caches/8.11.1/transforms/742e73e9855878fed429e684947de40e/transformed/jetified-material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/fbff071cdfc8815faf454b675cc8290e/transformed/jetified-ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.9.2] /home/agentlab/.gradle/caches/8.11.1/transforms/e4ace5ee7f908bd5b716069b65de3c37/transformed/jetified-activity-ktx-1.9.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.9.2] /home/agentlab/.gradle/caches/8.11.1/transforms/63bf4c9c40422b422f00c8fb0364e61f/transformed/jetified-activity-compose-1.9.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime:2.6.1] /home/agentlab/.gradle/caches/8.11.1/transforms/304ca672706739338009bafa1c761c8b/transformed/room-runtime-2.6.1/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.6.1] /home/agentlab/.gradle/caches/8.11.1/transforms/24d94b84454801d596438d9e27f148ff/transformed/jetified-room-ktx-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /home/agentlab/.gradle/caches/8.11.1/transforms/3077c4489918b2a59ff6fecbb7e84ebb/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] /home/agentlab/.gradle/caches/8.11.1/transforms/7cdaf445ed449f60faf61b120e203f39/transformed/sqlite-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/d7e949218769fb8e6af9c3b71cdb234b/transformed/jetified-runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/575fecb424b916c7883ce69732c7dcd7/transformed/jetified-runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/agentlab/.gradle/caches/8.11.1/transforms/a05f4b058705c10e0135abbe98552333/transformed/jetified-annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/agentlab/.gradle/caches/8.11.1/transforms/8e33bd5604188420fd04ef059cbafcf9/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /home/agentlab/.gradle/caches/8.11.1/transforms/fc776d51a7ee7d01c795c5fd61977815/transformed/exifinterface-1.3.7/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/1e078427d4f325cb9cc4d2a56190dedf/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/agentlab/.gradle/caches/8.11.1/transforms/c379453177cb117cdfff97f2bb5c27b9/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/e2f7c1486a1f98ea4aab1e4df8821ec2/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/agentlab/.gradle/caches/8.11.1/transforms/6337f83eb3a24936bb41e8ef01589356/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/2b8c3e23ab68abccc309abcb555c7194/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+	package
+		INJECTED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:2:11-69
+application
+ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:4:5-60:19
+INJECTED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:4:5-60:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/a368830371a012764da5e32fbb06a71d/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/a368830371a012764da5e32fbb06a71d/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] /home/agentlab/.gradle/caches/8.11.1/transforms/bf0e77d1729f001c9d8e57bb83e9ad00/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /home/agentlab/.gradle/caches/8.11.1/transforms/bf0e77d1729f001c9d8e57bb83e9ad00/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/282a4e657af6f338ca8611c4e9e9d772/transformed/jetified-lifecycle-process-2.8.6/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/282a4e657af6f338ca8611c4e9e9d772/transformed/jetified-lifecycle-process-2.8.6/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.room:room-runtime:2.6.1] /home/agentlab/.gradle/caches/8.11.1/transforms/304ca672706739338009bafa1c761c8b/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] /home/agentlab/.gradle/caches/8.11.1/transforms/304ca672706739338009bafa1c761c8b/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/agentlab/.gradle/caches/8.11.1/transforms/8e33bd5604188420fd04ef059cbafcf9/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/agentlab/.gradle/caches/8.11.1/transforms/8e33bd5604188420fd04ef059cbafcf9/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/agentlab/.gradle/caches/8.11.1/transforms/6337f83eb3a24936bb41e8ef01589356/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/agentlab/.gradle/caches/8.11.1/transforms/6337f83eb3a24936bb41e8ef01589356/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /home/agentlab/.gradle/caches/8.11.1/transforms/bf0e77d1729f001c9d8e57bb83e9ad00/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:9:9-35
+	android:label
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:7:9-41
+	android:roundIcon
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:8:9-54
+	android:icon
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:6:9-43
+	android:allowBackup
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:5:9-35
+	android:theme
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:10:9-53
+activity#com.agentlab.stickerkeyboard.MainActivity
+ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:13:9-21:20
+	android:label
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:16:13-45
+	android:exported
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:15:13-36
+	android:name
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:14:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:17:13-20:29
+action#android.intent.action.MAIN
+ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:18:17-68
+	android:name
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:18:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:19:17-76
+	android:name
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:19:27-74
+activity#com.agentlab.stickerkeyboard.ShareActivity
+ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:24:9-33:20
+	android:exported
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:26:13-36
+	android:theme
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:27:13-57
+	android:name
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:25:13-42
+intent-filter#action:name:android.intent.action.SEND+category:name:android.intent.category.DEFAULT+data:mimeType:image/*
+ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:28:13-32:29
+action#android.intent.action.SEND
+ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:29:17-68
+	android:name
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:29:25-66
+category#android.intent.category.DEFAULT
+ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:30:17-75
+	android:name
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:30:27-73
+data
+ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:31:17-51
+	android:mimeType
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:31:23-49
+service#com.agentlab.stickerkeyboard.keyboard.ImageKeyboardService
+ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:36:9-47:19
+	android:label
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:39:13-45
+	android:exported
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:40:13-70
+	android:name
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:37:13-58
+meta-data#android.view.im
+ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:41:13-43:49
+	android:resource
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:43:17-47
+	android:name
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:42:17-47
+intent-filter#action:name:android.view.InputMethod
+ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:44:13-46:29
+action#android.view.InputMethod
+ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:45:17-66
+	android:name
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:45:25-64
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:55:13-57:53
+	android:resource
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:57:17-51
+	android:name
+		ADDED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:56:17-67
+uses-sdk
+INJECTED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml
+INJECTED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml
+MERGED from [androidx.navigation:navigation-common:2.8.2] /home/agentlab/.gradle/caches/8.11.1/transforms/4ee145866fa61608e159e936e5e946e1/transformed/navigation-common-2.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.2] /home/agentlab/.gradle/caches/8.11.1/transforms/4ee145866fa61608e159e936e5e946e1/transformed/navigation-common-2.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.2] /home/agentlab/.gradle/caches/8.11.1/transforms/ea56e5251bffb4b280ed0f48019c4c9e/transformed/navigation-runtime-2.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.2] /home/agentlab/.gradle/caches/8.11.1/transforms/ea56e5251bffb4b280ed0f48019c4c9e/transformed/navigation-runtime-2.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.2] /home/agentlab/.gradle/caches/8.11.1/transforms/9fed4b461a75e32839993ea4be80e084/transformed/navigation-common-ktx-2.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.2] /home/agentlab/.gradle/caches/8.11.1/transforms/9fed4b461a75e32839993ea4be80e084/transformed/navigation-common-ktx-2.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.2] /home/agentlab/.gradle/caches/8.11.1/transforms/9a9e504a363ee95ca9e07daa65499dee/transformed/navigation-runtime-ktx-2.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.2] /home/agentlab/.gradle/caches/8.11.1/transforms/9a9e504a363ee95ca9e07daa65499dee/transformed/navigation-runtime-ktx-2.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.2] /home/agentlab/.gradle/caches/8.11.1/transforms/4a7147a0fe9afbd2e760ee2ffc234355/transformed/jetified-navigation-compose-2.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.2] /home/agentlab/.gradle/caches/8.11.1/transforms/4a7147a0fe9afbd2e760ee2ffc234355/transformed/jetified-navigation-compose-2.8.2/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.7.0] /home/agentlab/.gradle/caches/8.11.1/transforms/a293ec9882d19c0108f7b676720f8844/transformed/jetified-coil-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.7.0] /home/agentlab/.gradle/caches/8.11.1/transforms/a293ec9882d19c0108f7b676720f8844/transformed/jetified-coil-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] /home/agentlab/.gradle/caches/8.11.1/transforms/69a71a49c8db490635cbd612c53a8111/transformed/jetified-coil-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] /home/agentlab/.gradle/caches/8.11.1/transforms/69a71a49c8db490635cbd612c53a8111/transformed/jetified-coil-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] /home/agentlab/.gradle/caches/8.11.1/transforms/7f2fc3104a25907491b2e1cc62b30d3d/transformed/jetified-coil-compose-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] /home/agentlab/.gradle/caches/8.11.1/transforms/7f2fc3104a25907491b2e1cc62b30d3d/transformed/jetified-coil-compose-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] /home/agentlab/.gradle/caches/8.11.1/transforms/f0585bef2b6c64f5ca09d9e9e7456570/transformed/jetified-coil-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] /home/agentlab/.gradle/caches/8.11.1/transforms/f0585bef2b6c64f5ca09d9e9e7456570/transformed/jetified-coil-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /home/agentlab/.gradle/caches/8.11.1/transforms/5b46c09b41c8e7abca515c2b75c6b8d3/transformed/jetified-appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /home/agentlab/.gradle/caches/8.11.1/transforms/5b46c09b41c8e7abca515c2b75c6b8d3/transformed/jetified-appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /home/agentlab/.gradle/caches/8.11.1/transforms/7d56d4198e9a2a950c514091fed8d2f2/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /home/agentlab/.gradle/caches/8.11.1/transforms/7d56d4198e9a2a950c514091fed8d2f2/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.5.4] /home/agentlab/.gradle/caches/8.11.1/transforms/e75b1d17cd370192a2b11714a6e6b9e4/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /home/agentlab/.gradle/caches/8.11.1/transforms/e75b1d17cd370192a2b11714a6e6b9e4/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.9.2] /home/agentlab/.gradle/caches/8.11.1/transforms/2d20716507c2a4dcc712907963734cc2/transformed/jetified-activity-1.9.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.2] /home/agentlab/.gradle/caches/8.11.1/transforms/2d20716507c2a4dcc712907963734cc2/transformed/jetified-activity-1.9.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/531af081e5af56075786d353bfacce0a/transformed/jetified-emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/531af081e5af56075786d353bfacce0a/transformed/jetified-emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/ba61cb8929b7b9cb47649e88016fe7a3/transformed/jetified-material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/ba61cb8929b7b9cb47649e88016fe7a3/transformed/jetified-material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.0] /home/agentlab/.gradle/caches/8.11.1/transforms/d746cb3c0842abcb4052c460ac791d4f/transformed/jetified-material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.0] /home/agentlab/.gradle/caches/8.11.1/transforms/d746cb3c0842abcb4052c460ac791d4f/transformed/jetified-material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/baa2aa2aaf697e59c77292f3a35864fe/transformed/jetified-foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/baa2aa2aaf697e59c77292f3a35864fe/transformed/jetified-foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/0556c11dc09854754a4acadab45a7980/transformed/jetified-foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/0556c11dc09854754a4acadab45a7980/transformed/jetified-foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/242822f975074669d4b9ea1bafc5a9e3/transformed/jetified-animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/242822f975074669d4b9ea1bafc5a9e3/transformed/jetified-animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/d27f72254639b3c8ae1adf3ea54097e6/transformed/jetified-animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/d27f72254639b3c8ae1adf3ea54097e6/transformed/jetified-animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/43c77f5617143c6fcde13b6604969d18/transformed/jetified-ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/43c77f5617143c6fcde13b6604969d18/transformed/jetified-ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/806b79bc0f879e9ae15c6dbab9575863/transformed/jetified-ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/806b79bc0f879e9ae15c6dbab9575863/transformed/jetified-ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/c0404fa9b5e589f9eceb3dae8b0851f5/transformed/jetified-ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/c0404fa9b5e589f9eceb3dae8b0851f5/transformed/jetified-ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/fb28ba9ebbb0d8ff83144e2314579c24/transformed/jetified-ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/fb28ba9ebbb0d8ff83144e2314579c24/transformed/jetified-ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/c7a6d41970cad05a527eebdf8b142d3f/transformed/jetified-ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/c7a6d41970cad05a527eebdf8b142d3f/transformed/jetified-ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/7521bc48ff2079ed6555e7ced23e93fa/transformed/jetified-ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/7521bc48ff2079ed6555e7ced23e93fa/transformed/jetified-ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/a368830371a012764da5e32fbb06a71d/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/a368830371a012764da5e32fbb06a71d/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/27d39ca6fcaf5746ae796aa44f7f4d93/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/27d39ca6fcaf5746ae796aa44f7f4d93/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /home/agentlab/.gradle/caches/8.11.1/transforms/31e0d8d2b5eda0f56b81882f5bfc08ce/transformed/recyclerview-1.3.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /home/agentlab/.gradle/caches/8.11.1/transforms/31e0d8d2b5eda0f56b81882f5bfc08ce/transformed/recyclerview-1.3.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/9f6088d70e2b6e9c58a2c7b983ed4808/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/9f6088d70e2b6e9c58a2c7b983ed4808/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.13.1] /home/agentlab/.gradle/caches/8.11.1/transforms/6b8bdce836d4220944717c657252b28b/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /home/agentlab/.gradle/caches/8.11.1/transforms/6b8bdce836d4220944717c657252b28b/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/d35dfea1c4560214dc3871edd0023ad3/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/d35dfea1c4560214dc3871edd0023ad3/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/9bcb4ca8bf5cb8da0cb2bed5f1ce8707/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/9bcb4ca8bf5cb8da0cb2bed5f1ce8707/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/90fd9fbacd517f5e9183070ceb4ec86e/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/90fd9fbacd517f5e9183070ceb4ec86e/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/agentlab/.gradle/caches/8.11.1/transforms/61390223994a0fa520eb3bebfcac5249/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/agentlab/.gradle/caches/8.11.1/transforms/61390223994a0fa520eb3bebfcac5249/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/agentlab/.gradle/caches/8.11.1/transforms/2458e6e7f6710282bbc798e8adc41e91/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/agentlab/.gradle/caches/8.11.1/transforms/2458e6e7f6710282bbc798e8adc41e91/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/f8715cf485cade0012f7aeee84328dd0/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/f8715cf485cade0012f7aeee84328dd0/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/agentlab/.gradle/caches/8.11.1/transforms/529712f67e760cfba4740f06ac2dda17/transformed/jetified-graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/agentlab/.gradle/caches/8.11.1/transforms/529712f67e760cfba4740f06ac2dda17/transformed/jetified-graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.13.1] /home/agentlab/.gradle/caches/8.11.1/transforms/bf0e77d1729f001c9d8e57bb83e9ad00/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /home/agentlab/.gradle/caches/8.11.1/transforms/bf0e77d1729f001c9d8e57bb83e9ad00/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/agentlab/.gradle/caches/8.11.1/transforms/a7a864b8dc7d2b08b8d5f13b5da1cc5b/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/agentlab/.gradle/caches/8.11.1/transforms/a7a864b8dc7d2b08b8d5f13b5da1cc5b/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/agentlab/.gradle/caches/8.11.1/transforms/9d44336b9f6ea671460b18e8bc61fcad/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/agentlab/.gradle/caches/8.11.1/transforms/9d44336b9f6ea671460b18e8bc61fcad/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/c1006269ad9d4931e07fca2dcac46b02/transformed/jetified-lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/c1006269ad9d4931e07fca2dcac46b02/transformed/jetified-lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/a61625b869681fa0e7f04eff3da74871/transformed/jetified-lifecycle-livedata-core-ktx-2.8.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/a61625b869681fa0e7f04eff3da74871/transformed/jetified-lifecycle-livedata-core-ktx-2.8.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/d826313c89e9d136ffe06697b061c1f4/transformed/lifecycle-livedata-2.8.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/d826313c89e9d136ffe06697b061c1f4/transformed/lifecycle-livedata-2.8.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/8269edb335f8a590ada5f1b2ab9ec4ff/transformed/jetified-lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/8269edb335f8a590ada5f1b2ab9ec4ff/transformed/jetified-lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/0f6f17a851e742c0e2abfc8c8d200531/transformed/lifecycle-viewmodel-2.8.6/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/0f6f17a851e742c0e2abfc8c8d200531/transformed/lifecycle-viewmodel-2.8.6/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/cf25110ad9d73e1a39ce1dd9e5d28d0b/transformed/jetified-lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/cf25110ad9d73e1a39ce1dd9e5d28d0b/transformed/jetified-lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/e40833aea8bd855839017705d0f11e0a/transformed/lifecycle-livedata-core-2.8.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/e40833aea8bd855839017705d0f11e0a/transformed/lifecycle-livedata-core-2.8.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/282a4e657af6f338ca8611c4e9e9d772/transformed/jetified-lifecycle-process-2.8.6/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/282a4e657af6f338ca8611c4e9e9d772/transformed/jetified-lifecycle-process-2.8.6/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/2bda708c891f5e57e9867aae565b5e47/transformed/jetified-lifecycle-viewmodel-savedstate-2.8.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/2bda708c891f5e57e9867aae565b5e47/transformed/jetified-lifecycle-viewmodel-savedstate-2.8.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/0b1100d50fee52ef75c9481c18eb0cd4/transformed/jetified-lifecycle-viewmodel-ktx-2.8.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/0b1100d50fee52ef75c9481c18eb0cd4/transformed/jetified-lifecycle-viewmodel-ktx-2.8.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/09e1f39aeb11e7bd2bbea6662bf0e7d3/transformed/jetified-lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/09e1f39aeb11e7bd2bbea6662bf0e7d3/transformed/jetified-lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/cca55aacec6a482437f2965c3c03b69d/transformed/jetified-lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/cca55aacec6a482437f2965c3c03b69d/transformed/jetified-lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /home/agentlab/.gradle/caches/8.11.1/transforms/884758e1c74db67dc6f807fc2ad26c08/transformed/jetified-accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /home/agentlab/.gradle/caches/8.11.1/transforms/884758e1c74db67dc6f807fc2ad26c08/transformed/jetified-accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.0] /home/agentlab/.gradle/caches/8.11.1/transforms/742e73e9855878fed429e684947de40e/transformed/jetified-material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.0] /home/agentlab/.gradle/caches/8.11.1/transforms/742e73e9855878fed429e684947de40e/transformed/jetified-material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/fbff071cdfc8815faf454b675cc8290e/transformed/jetified-ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/fbff071cdfc8815faf454b675cc8290e/transformed/jetified-ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.2] /home/agentlab/.gradle/caches/8.11.1/transforms/e4ace5ee7f908bd5b716069b65de3c37/transformed/jetified-activity-ktx-1.9.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.2] /home/agentlab/.gradle/caches/8.11.1/transforms/e4ace5ee7f908bd5b716069b65de3c37/transformed/jetified-activity-ktx-1.9.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.2] /home/agentlab/.gradle/caches/8.11.1/transforms/63bf4c9c40422b422f00c8fb0364e61f/transformed/jetified-activity-compose-1.9.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.2] /home/agentlab/.gradle/caches/8.11.1/transforms/63bf4c9c40422b422f00c8fb0364e61f/transformed/jetified-activity-compose-1.9.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /home/agentlab/.gradle/caches/8.11.1/transforms/304ca672706739338009bafa1c761c8b/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /home/agentlab/.gradle/caches/8.11.1/transforms/304ca672706739338009bafa1c761c8b/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /home/agentlab/.gradle/caches/8.11.1/transforms/24d94b84454801d596438d9e27f148ff/transformed/jetified-room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /home/agentlab/.gradle/caches/8.11.1/transforms/24d94b84454801d596438d9e27f148ff/transformed/jetified-room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /home/agentlab/.gradle/caches/8.11.1/transforms/3077c4489918b2a59ff6fecbb7e84ebb/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /home/agentlab/.gradle/caches/8.11.1/transforms/3077c4489918b2a59ff6fecbb7e84ebb/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /home/agentlab/.gradle/caches/8.11.1/transforms/7cdaf445ed449f60faf61b120e203f39/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /home/agentlab/.gradle/caches/8.11.1/transforms/7cdaf445ed449f60faf61b120e203f39/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/d7e949218769fb8e6af9c3b71cdb234b/transformed/jetified-runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/d7e949218769fb8e6af9c3b71cdb234b/transformed/jetified-runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/575fecb424b916c7883ce69732c7dcd7/transformed/jetified-runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.2] /home/agentlab/.gradle/caches/8.11.1/transforms/575fecb424b916c7883ce69732c7dcd7/transformed/jetified-runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/agentlab/.gradle/caches/8.11.1/transforms/a05f4b058705c10e0135abbe98552333/transformed/jetified-annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/agentlab/.gradle/caches/8.11.1/transforms/a05f4b058705c10e0135abbe98552333/transformed/jetified-annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/agentlab/.gradle/caches/8.11.1/transforms/8e33bd5604188420fd04ef059cbafcf9/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/agentlab/.gradle/caches/8.11.1/transforms/8e33bd5604188420fd04ef059cbafcf9/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /home/agentlab/.gradle/caches/8.11.1/transforms/fc776d51a7ee7d01c795c5fd61977815/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /home/agentlab/.gradle/caches/8.11.1/transforms/fc776d51a7ee7d01c795c5fd61977815/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/1e078427d4f325cb9cc4d2a56190dedf/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/1e078427d4f325cb9cc4d2a56190dedf/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/agentlab/.gradle/caches/8.11.1/transforms/c379453177cb117cdfff97f2bb5c27b9/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/agentlab/.gradle/caches/8.11.1/transforms/c379453177cb117cdfff97f2bb5c27b9/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/e2f7c1486a1f98ea4aab1e4df8821ec2/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/e2f7c1486a1f98ea4aab1e4df8821ec2/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/agentlab/.gradle/caches/8.11.1/transforms/6337f83eb3a24936bb41e8ef01589356/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/agentlab/.gradle/caches/8.11.1/transforms/6337f83eb3a24936bb41e8ef01589356/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/2b8c3e23ab68abccc309abcb555c7194/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/agentlab/.gradle/caches/8.11.1/transforms/2b8c3e23ab68abccc309abcb555c7194/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+	android:targetSdkVersion
+		INJECTED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/a368830371a012764da5e32fbb06a71d/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/282a4e657af6f338ca8611c4e9e9d772/transformed/jetified-lifecycle-process-2.8.6/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/282a4e657af6f338ca8611c4e9e9d772/transformed/jetified-lifecycle-process-2.8.6/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/agentlab/.gradle/caches/8.11.1/transforms/6337f83eb3a24936bb41e8ef01589356/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/agentlab/.gradle/caches/8.11.1/transforms/6337f83eb3a24936bb41e8ef01589356/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/a368830371a012764da5e32fbb06a71d/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/a368830371a012764da5e32fbb06a71d/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/a368830371a012764da5e32fbb06a71d/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/a368830371a012764da5e32fbb06a71d/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/a368830371a012764da5e32fbb06a71d/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/a368830371a012764da5e32fbb06a71d/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/a368830371a012764da5e32fbb06a71d/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/agentlab/.gradle/caches/8.11.1/transforms/bf0e77d1729f001c9d8e57bb83e9ad00/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /home/agentlab/.gradle/caches/8.11.1/transforms/bf0e77d1729f001c9d8e57bb83e9ad00/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/agentlab/.gradle/caches/8.11.1/transforms/bf0e77d1729f001c9d8e57bb83e9ad00/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#com.agentlab.stickerkeyboard.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/agentlab/.gradle/caches/8.11.1/transforms/bf0e77d1729f001c9d8e57bb83e9ad00/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /home/agentlab/.gradle/caches/8.11.1/transforms/bf0e77d1729f001c9d8e57bb83e9ad00/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/agentlab/.gradle/caches/8.11.1/transforms/bf0e77d1729f001c9d8e57bb83e9ad00/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/agentlab/.gradle/caches/8.11.1/transforms/bf0e77d1729f001c9d8e57bb83e9ad00/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/agentlab/.gradle/caches/8.11.1/transforms/bf0e77d1729f001c9d8e57bb83e9ad00/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#com.agentlab.stickerkeyboard.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/agentlab/.gradle/caches/8.11.1/transforms/bf0e77d1729f001c9d8e57bb83e9ad00/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/agentlab/.gradle/caches/8.11.1/transforms/bf0e77d1729f001c9d8e57bb83e9ad00/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/282a4e657af6f338ca8611c4e9e9d772/transformed/jetified-lifecycle-process-2.8.6/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/282a4e657af6f338ca8611c4e9e9d772/transformed/jetified-lifecycle-process-2.8.6/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/282a4e657af6f338ca8611c4e9e9d772/transformed/jetified-lifecycle-process-2.8.6/AndroidManifest.xml:30:17-78
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] /home/agentlab/.gradle/caches/8.11.1/transforms/304ca672706739338009bafa1c761c8b/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] /home/agentlab/.gradle/caches/8.11.1/transforms/304ca672706739338009bafa1c761c8b/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] /home/agentlab/.gradle/caches/8.11.1/transforms/304ca672706739338009bafa1c761c8b/transformed/room-runtime-2.6.1/AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] /home/agentlab/.gradle/caches/8.11.1/transforms/304ca672706739338009bafa1c761c8b/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] /home/agentlab/.gradle/caches/8.11.1/transforms/304ca672706739338009bafa1c761c8b/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:25-92

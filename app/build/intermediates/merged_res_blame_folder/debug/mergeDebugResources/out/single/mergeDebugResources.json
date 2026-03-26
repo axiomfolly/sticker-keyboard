@@ -1,0 +1,74 @@
+[
+    {
+        "merged": "com.agentlab.stickerkeyboard.app-debug-60:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.agentlab.stickerkeyboard.app-main-62:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.agentlab.stickerkeyboard.app-debug-60:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.agentlab.stickerkeyboard.app-main-62:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.agentlab.stickerkeyboard.app-debug-60:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.agentlab.stickerkeyboard.app-main-62:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.agentlab.stickerkeyboard.app-debug-60:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.agentlab.stickerkeyboard.app-main-62:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.agentlab.stickerkeyboard.app-debug-60:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.agentlab.stickerkeyboard.app-main-62:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.agentlab.stickerkeyboard.app-debug-60:/xml_file_paths.xml.flat",
+        "source": "com.agentlab.stickerkeyboard.app-main-62:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.agentlab.stickerkeyboard.app-debug-60:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.agentlab.stickerkeyboard.app-main-62:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.agentlab.stickerkeyboard.app-debug-60:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.agentlab.stickerkeyboard.app-main-62:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.agentlab.stickerkeyboard.app-debug-60:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.agentlab.stickerkeyboard.app-main-62:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.agentlab.stickerkeyboard.app-debug-60:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.agentlab.stickerkeyboard.app-main-62:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.agentlab.stickerkeyboard.app-debug-60:/xml_method.xml.flat",
+        "source": "com.agentlab.stickerkeyboard.app-main-62:/xml/method.xml"
+    },
+    {
+        "merged": "com.agentlab.stickerkeyboard.app-debug-60:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.agentlab.stickerkeyboard.app-main-62:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.agentlab.stickerkeyboard.app-debug-60:/layout_item_sticker.xml.flat",
+        "source": "com.agentlab.stickerkeyboard.app-main-62:/layout/item_sticker.xml"
+    },
+    {
+        "merged": "com.agentlab.stickerkeyboard.app-debug-60:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.agentlab.stickerkeyboard.app-main-62:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.agentlab.stickerkeyboard.app-debug-60:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.agentlab.stickerkeyboard.app-main-62:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.agentlab.stickerkeyboard.app-debug-60:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.agentlab.stickerkeyboard.app-main-62:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.agentlab.stickerkeyboard.app-debug-60:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.agentlab.stickerkeyboard.app-main-62:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.agentlab.stickerkeyboard.app-debug-60:/layout_keyboard_view.xml.flat",
+        "source": "com.agentlab.stickerkeyboard.app-main-62:/layout/keyboard_view.xml"
+    }
+]

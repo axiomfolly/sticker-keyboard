@@ -1,0 +1,206 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.agentlab.stickerkeyboard"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="28"
+9        android:targetSdkVersion="35" />
+10
+11    <permission
+11-->[androidx.core:core:1.13.1] /home/agentlab/.gradle/caches/8.11.1/transforms/bf0e77d1729f001c9d8e57bb83e9ad00/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+12        android:name="com.agentlab.stickerkeyboard.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.13.1] /home/agentlab/.gradle/caches/8.11.1/transforms/bf0e77d1729f001c9d8e57bb83e9ad00/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.13.1] /home/agentlab/.gradle/caches/8.11.1/transforms/bf0e77d1729f001c9d8e57bb83e9ad00/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="com.agentlab.stickerkeyboard.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.13.1] /home/agentlab/.gradle/caches/8.11.1/transforms/bf0e77d1729f001c9d8e57bb83e9ad00/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.13.1] /home/agentlab/.gradle/caches/8.11.1/transforms/bf0e77d1729f001c9d8e57bb83e9ad00/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:4:5-60:19
+18        android:allowBackup="true"
+18-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:5:9-35
+19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+19-->[androidx.core:core:1.13.1] /home/agentlab/.gradle/caches/8.11.1/transforms/bf0e77d1729f001c9d8e57bb83e9ad00/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+20        android:debuggable="true"
+21        android:extractNativeLibs="false"
+22        android:icon="@mipmap/ic_launcher"
+22-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:6:9-43
+23        android:label="@string/app_name"
+23-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:7:9-41
+24        android:roundIcon="@mipmap/ic_launcher_round"
+24-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:8:9-54
+25        android:supportsRtl="true"
+25-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:9:9-35
+26        android:theme="@style/Theme.StickerKeyboard" >
+26-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:10:9-53
+27
+28        <!-- Main Activity -->
+29        <activity
+29-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:13:9-21:20
+30            android:name="com.agentlab.stickerkeyboard.MainActivity"
+30-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:14:13-41
+31            android:exported="true"
+31-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:15:13-36
+32            android:label="@string/app_name" >
+32-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:16:13-45
+33            <intent-filter>
+33-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:17:13-20:29
+34                <action android:name="android.intent.action.MAIN" />
+34-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:18:17-68
+34-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:18:25-66
+35
+36                <category android:name="android.intent.category.LAUNCHER" />
+36-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:19:17-76
+36-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:19:27-74
+37            </intent-filter>
+38        </activity>
+39
+40        <!-- Share receiver -->
+41        <activity
+41-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:24:9-33:20
+42            android:name="com.agentlab.stickerkeyboard.ShareActivity"
+42-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:25:13-42
+43            android:exported="true"
+43-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:26:13-36
+44            android:theme="@style/Theme.StickerKeyboard" >
+44-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:27:13-57
+45            <intent-filter>
+45-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:28:13-32:29
+46                <action android:name="android.intent.action.SEND" />
+46-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:29:17-68
+46-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:29:25-66
+47
+48                <category android:name="android.intent.category.DEFAULT" />
+48-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:30:17-75
+48-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:30:27-73
+49
+50                <data android:mimeType="image/*" />
+50-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:31:17-51
+50-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:31:23-49
+51            </intent-filter>
+52        </activity>
+53
+54        <!-- IME Service -->
+55        <service
+55-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:36:9-47:19
+56            android:name="com.agentlab.stickerkeyboard.keyboard.ImageKeyboardService"
+56-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:37:13-58
+57            android:exported="true"
+57-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:38:13-36
+58            android:label="Sticker Keyboard"
+58-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:39:13-45
+59            android:permission="android.permission.BIND_INPUT_METHOD" >
+59-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:40:13-70
+60            <meta-data
+60-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:41:13-43:49
+61                android:name="android.view.im"
+61-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:42:17-47
+62                android:resource="@xml/method" />
+62-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:43:17-47
+63
+64            <intent-filter>
+64-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:44:13-46:29
+65                <action android:name="android.view.InputMethod" />
+65-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:45:17-66
+65-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:45:25-64
+66            </intent-filter>
+67        </service>
+68
+69        <!-- FileProvider -->
+70        <provider
+71            android:name="androidx.core.content.FileProvider"
+71-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:51:13-62
+72            android:authorities="com.agentlab.stickerkeyboard.fileprovider"
+72-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:52:13-64
+73            android:exported="false"
+73-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:53:13-37
+74            android:grantUriPermissions="true" >
+74-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:54:13-47
+75            <meta-data
+75-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:55:13-57:53
+76                android:name="android.support.FILE_PROVIDER_PATHS"
+76-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:56:17-67
+77                android:resource="@xml/file_paths" />
+77-->/home/agentlab/android-projects/sticker-keyboard/app/src/main/AndroidManifest.xml:57:17-51
+78        </provider>
+79        <provider
+79-->[androidx.emoji2:emoji2:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/a368830371a012764da5e32fbb06a71d/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+80            android:name="androidx.startup.InitializationProvider"
+80-->[androidx.emoji2:emoji2:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/a368830371a012764da5e32fbb06a71d/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:25:13-67
+81            android:authorities="com.agentlab.stickerkeyboard.androidx-startup"
+81-->[androidx.emoji2:emoji2:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/a368830371a012764da5e32fbb06a71d/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:26:13-68
+82            android:exported="false" >
+82-->[androidx.emoji2:emoji2:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/a368830371a012764da5e32fbb06a71d/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:27:13-37
+83            <meta-data
+83-->[androidx.emoji2:emoji2:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/a368830371a012764da5e32fbb06a71d/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+84                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+84-->[androidx.emoji2:emoji2:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/a368830371a012764da5e32fbb06a71d/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:30:17-75
+85                android:value="androidx.startup" />
+85-->[androidx.emoji2:emoji2:1.3.0] /home/agentlab/.gradle/caches/8.11.1/transforms/a368830371a012764da5e32fbb06a71d/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:31:17-49
+86            <meta-data
+86-->[androidx.lifecycle:lifecycle-process:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/282a4e657af6f338ca8611c4e9e9d772/transformed/jetified-lifecycle-process-2.8.6/AndroidManifest.xml:29:13-31:52
+87                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+87-->[androidx.lifecycle:lifecycle-process:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/282a4e657af6f338ca8611c4e9e9d772/transformed/jetified-lifecycle-process-2.8.6/AndroidManifest.xml:30:17-78
+88                android:value="androidx.startup" />
+88-->[androidx.lifecycle:lifecycle-process:2.8.6] /home/agentlab/.gradle/caches/8.11.1/transforms/282a4e657af6f338ca8611c4e9e9d772/transformed/jetified-lifecycle-process-2.8.6/AndroidManifest.xml:31:17-49
+89            <meta-data
+89-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+90                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+90-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+91                android:value="androidx.startup" />
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+92        </provider>
+93
+94        <service
+94-->[androidx.room:room-runtime:2.6.1] /home/agentlab/.gradle/caches/8.11.1/transforms/304ca672706739338009bafa1c761c8b/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+95            android:name="androidx.room.MultiInstanceInvalidationService"
+95-->[androidx.room:room-runtime:2.6.1] /home/agentlab/.gradle/caches/8.11.1/transforms/304ca672706739338009bafa1c761c8b/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+96            android:directBootAware="true"
+96-->[androidx.room:room-runtime:2.6.1] /home/agentlab/.gradle/caches/8.11.1/transforms/304ca672706739338009bafa1c761c8b/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+97            android:exported="false" />
+97-->[androidx.room:room-runtime:2.6.1] /home/agentlab/.gradle/caches/8.11.1/transforms/304ca672706739338009bafa1c761c8b/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+98
+99        <receiver
+99-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+100            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+100-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+101            android:directBootAware="false"
+101-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+102            android:enabled="true"
+102-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+103            android:exported="true"
+103-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+104            android:permission="android.permission.DUMP" >
+104-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+105            <intent-filter>
+105-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+106                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+106-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+106-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+107            </intent-filter>
+108            <intent-filter>
+108-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+109                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+109-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+109-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+110            </intent-filter>
+111            <intent-filter>
+111-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+112                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+112-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+112-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+113            </intent-filter>
+114            <intent-filter>
+114-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+115                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+115-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+115-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/agentlab/.gradle/caches/8.11.1/transforms/49f477e30ee0fbc547e7b928bb8e36fc/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+116            </intent-filter>
+117        </receiver>
+118    </application>
+119
+120</manifest>
